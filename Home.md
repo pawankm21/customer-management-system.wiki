@@ -1,4 +1,4 @@
-Welcome to the customer-management-system wiki!
+![new](https://github.com/pawankm21/customer-management-system/blob/master/New%20folder/image.png)Welcome to the customer-management-system wiki!
 ![profile](https://github.com/pawankm21/customer-management-system/blob/master/New%20folder/image.png)
 
 ______________________________________________________________________________________________________________________________________________
